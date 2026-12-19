@@ -241,6 +241,7 @@ local function list_or_jump(action, title, funname, params, opts)
         first_encoding --[[@as "utf-8"|"utf-16"|"utf-32"]],
         { reuse_win = opts.reuse_win }
       )
+      vim.cmd("norm! zz")
     else
       pickers
         .new(opts, {
